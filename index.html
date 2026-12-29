@@ -1,94 +1,107 @@
- 
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090d20">
-  <meta name="description" content="Official BlockNova Privacy Policy. Learn how BlockNova handles information, advertising, device data and user privacy.">
-  <title>Privacy Policy | BlockNova</title>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BlockNova</title>
   <style>
+    :root {
+      --bg: #0b0d1e;
+      --surface: #141833;
+      --surface-alt: #1b2042;
+      --border: #2a3161;
+      --text: #e8ecf8;
+      --muted: #9aa3c7;
+      --accent: #00e5ff;
+      --gold: #ffd54f;
+    }
+
     * {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }
 
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: #090d20;
-      color: #e8edf8;
-      line-height: 1.75;
-    }
-
-    header {
-      text-align: center;
-      padding: 65px 20px 45px;
-      background: radial-gradient(circle at top, #173b66, #090d20 70%);
-      border-bottom: 1px solid #23345a;
-    }
-
-    .logo {
-      font-size: clamp(32px, 7vw, 54px);
-      font-weight: 900;
-      letter-spacing: 3px;
-      background: linear-gradient(90deg, #00e5ff, #8b5cf6, #ff69d4);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    header p {
-      color: #aab7d0;
-      margin-top: 10px;
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #171d42 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.68;
     }
 
     .container {
-      width: min(900px, 92%);
-      margin: 35px auto 70px;
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
 
-    .intro {
-      background: #141d36;
-      border: 1px solid #263b65;
-      border-radius: 16px;
-      padding: 25px;
-      margin-bottom: 25px;
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 26px;
     }
 
-    section {
-      background: #111a30;
-      border: 1px solid #243452;
-      border-radius: 14px;
-      padding: 24px;
-      margin-bottom: 18px;
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #0b0d1e;
+      background: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
     }
 
     h2 {
-      color: #39d9ff;
+      margin: 28px 0 10px;
       font-size: 20px;
-      margin-bottom: 12px;
+      color: var(--accent);
     }
 
-    p {
-      color: #c2cce0;
-      margin-bottom: 12px;
+    p, li {
+      font-size: 15px;
+      color: var(--text);
     }
 
     ul {
-      padding-left: 22px;
-      color: #c2cce0;
+      padding-left: 20px;
+      margin: 10px 0 16px;
     }
 
     li {
       margin-bottom: 8px;
     }
 
+    .card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+    }
+
     a {
-      color: #50dfff;
+      color: var(--accent);
       text-decoration: none;
-      overflow-wrap: anywhere;
     }
 
     a:hover {
@@ -96,311 +109,151 @@
     }
 
     footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
       text-align: center;
-      padding: 28px 15px;
-      border-top: 1px solid #243452;
-      color: #8996ae;
-      font-size: 14px;
-    }
-
-    .updated {
-      color: #fbbf24;
-      font-weight: bold;
     }
 
     @media (max-width: 600px) {
-      header {
-        padding: 45px 15px 35px;
+      .container {
+        padding: 24px 18px;
       }
-
-      section, .intro {
-        padding: 18px;
-      }
-
-      h2 {
-        font-size: 18px;
+      h1 {
+        font-size: 24px;
       }
     }
   </style>
 </head>
-
 <body>
-
-<header>
-  <div class="logo">BLOCKNOVA</div>
-  <h1>Privacy Policy</h1>
-  <p>Your privacy matters. Play, enjoy and stay informed.</p>
-</header>
-
-<main class="container">
-
-  <div class="intro">
-    <p><strong>Effective Date:</strong> December 29, 2026</p>
-    <p class="updated">Last Updated: December 29, 2026</p>
+  <main class="container">
+    <header>
+      <span class="badge">BlockNova</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        <strong>Developer:</strong> Kefayet &nbsp;|&nbsp;
+        <strong>Package ID:</strong> com.aistudio.blocknova.blast &nbsp;|&nbsp;
+        <strong>Effective Date:</strong> December 29, 2026
+      </p>
+    </header>
 
     <p>
-      Welcome to BlockNova! This Privacy Policy explains how
-      BlockNova ("we", "our" or "us") handles information when
-      you download, install and use our mobile game.
+      This Privacy Policy explains how <strong>Kefayet</strong> ("we", "our", or "us") handles information
+      when you play the mobile game <strong>BlockNova</strong> (Android package:
+      <code>com.aistudio.blocknova.blast</code>). By installing or using BlockNova, you agree to the practices
+      described in this policy.
     </p>
 
+    <h2>1. Information Stored Locally on Your Device</h2>
     <p>
-      By using BlockNova, you acknowledge this Privacy Policy.
-      Please read it carefully.
+      BlockNova does <strong>not</strong> require user registration, login accounts, or personal profile
+      submission. We do not collect your name, phone number, contacts, photos, microphone recordings, or
+      precise GPS location.
     </p>
-  </div>
-
-  <section>
-    <h2>1. Information We May Collect</h2>
     <p>
-      Depending on the features and services you use, BlockNova
-      and its service providers may process the following information:
+      Your gameplay progress and preferences are saved locally on your device using Android local storage
+      (<code>SharedPreferences</code>), including:
     </p>
     <ul>
-      <li>Device model, operating system and application version.</li>
-      <li>Device identifiers and advertising identifiers, where permitted.</li>
-      <li>Game progress, scores, achievements and gameplay preferences.</li>
-      <li>Advertising interaction and ad performance information.</li>
-      <li>Crash reports, diagnostics and technical information.</li>
-      <li>Purchase and transaction status where in-app purchases are enabled.</li>
+      <li>High scores, level/stage progress, missions, streaks, and lifetime gameplay statistics.</li>
+      <li>Virtual coins, XP, boosters, and unlocked/equipped skins, themes, effects, animations, and sound packs.</li>
+      <li>In-game preferences such as audio volume, vibration/haptics, reduced motion, high-contrast mode, and graphics quality.</li>
     </ul>
-    <p>
-      We do not intentionally request your contacts, personal photos
-      or precise location for ordinary puzzle gameplay.
-    </p>
-  </section>
 
-  <section>
-    <h2>2. Advertising and Google AdMob</h2>
+    <h2>2. Third-Party Services &amp; Data Collection</h2>
     <p>
-      BlockNova may use Google AdMob to display advertisements,
-      including banner, interstitial, app open and rewarded advertisements.
+      While we do not operate our own user-tracking servers, BlockNova integrates official Google services
+      that may collect certain device and diagnostic data in accordance with their own privacy policies:
     </p>
-    <p>
-      Google and its advertising partners may process information
-      such as advertising identifiers, device information, IP address
-      and advertising interaction data, subject to applicable settings
-      and consent requirements.
-    </p>
-    <p>
-      Rewarded advertisements are optional. Players may receive
-      in-game rewards after successfully completing an eligible
-      rewarded advertisement.
-    </p>
-    <p>
-      Google advertising services:
-      <a href="https://policies.google.com/privacy" target="_blank"
-         rel="noopener noreferrer">Google Privacy Policy</a>
-    </p>
-    <p>
-      You can manage available advertising privacy settings through
-      your Android device and Google's privacy controls.
-    </p>
-  </section>
 
-  <section>
-    <h2>3. How We Use Information</h2>
-    <p>Information may be used to:</p>
+    <div class="card">
+      <strong>Google AdMob &amp; User Messaging Platform (UMP)</strong>
+      <p>
+        BlockNova uses Google AdMob to display advertisements (such as optional rewarded videos,
+        interstitials between eligible transitions, and shop banners). AdMob and its mediation/ad partners
+        may automatically collect:
+      </p>
+      <ul>
+        <li>Google Advertising ID (<code>AD_ID</code>), IP address (used for approximate regional location), and device identifiers.</li>
+        <li>Device type, operating system version, language settings, and crash/performance diagnostics.</li>
+        <li>Ad interaction events (impressions, clicks, and reward completion callbacks).</li>
+      </ul>
+      <p>
+        Where required by law (such as the EEA, UK, or applicable US states), BlockNova displays Google's
+        consent form (UMP) before requesting personalized ads. You can update your consent preferences anytime
+        inside the game via <strong>Settings &rarr; Privacy &amp; Ad Preferences</strong>, or in your Android
+        device settings by resetting/disabling Ads Personalization.
+      </p>
+      <p>
+        Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+        &nbsp;|&nbsp;
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">How Google uses information from apps</a>
+      </p>
+    </div>
+
+    <div class="card">
+      <strong>Google Play Billing (In-App Purchases)</strong>
+      <p>
+        Optional in-app purchases (such as block skins, destruction effects, sound packs, animation packs,
+        special block passes, and booster bundles) are processed directly through <strong>Google Play</strong>.
+        We never receive or store your credit card, bank details, or billing address. Google Play provides
+        anonymous purchase verification tokens so the app can unlock and restore your owned items.
+      </p>
+      <p>
+        Learn more: <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>
+      </p>
+    </div>
+
+    <h2>3. App Permissions</h2>
+    <p>BlockNova requests only the minimal Android permissions required for core functionality:</p>
     <ul>
-      <li>Operate and maintain the BlockNova game.</li>
-      <li>Save and restore gameplay progress.</li>
-      <li>Provide rewards, achievements and game features.</li>
-      <li>Process and verify eligible purchases.</li>
-      <li>Display and measure advertisements.</li>
-      <li>Identify technical problems and prevent abuse.</li>
-      <li>Improve performance, stability and user experience.</li>
+      <li><strong>INTERNET &amp; ACCESS_NETWORK_STATE:</strong> Required to load ads, gather privacy consent, and verify Google Play purchases.</li>
+      <li><strong>VIBRATE:</strong> Used only for optional tactile haptic feedback during gameplay (can be disabled in Settings).</li>
+      <li><strong>AD_ID:</strong> Used by Google AdMob for ad delivery, frequency capping, and fraud prevention.</li>
     </ul>
-  </section>
 
-  <section>
-    <h2>4. Game Progress and Local Storage</h2>
+    <h2>4. Children's Privacy</h2>
     <p>
-      BlockNova may store game information locally on your device,
-      including coins, levels, scores, unlocked effects, settings,
-      achievements and gameplay preferences.
+      BlockNova is designed for a general audience and configures Google AdMob with a family-appropriate
+      maximum ad content rating (PG). We do not knowingly collect personal information from children under
+      the age of 13 (or the minimum digital consent age in your jurisdiction). If you believe a child has
+      provided personal information to us, please contact us immediately so we can assist with removal.
     </p>
-    <p>
-      Removing the application or clearing its data may delete
-      locally stored progress unless a supported backup or
-      synchronization service is available.
-    </p>
-  </section>
 
-  <section>
-    <h2>5. In-App Purchases</h2>
-    <p>
-      BlockNova may offer optional digital content, temporary
-      premium features, cosmetic items and other in-game purchases.
-    </p>
-    <p>
-      Payments are processed through Google Play Billing.
-      We do not directly receive or store your complete payment
-      card information.
-    </p>
-    <p>
-      Google Play may process transaction information according
-      to its own privacy policies and terms.
-    </p>
-    <p>
-      Learn more:
-      <a href="https://payments.google.com/" target="_blank"
-         rel="noopener noreferrer">Google Payments</a>
-    </p>
-  </section>
-
-  <section>
-    <h2>6. Third-Party Services</h2>
-    <p>
-      BlockNova may integrate third-party services for advertising,
-      payment processing, diagnostics and application functionality.
-    </p>
-    <p>These services may include:</p>
+    <h2>5. Data Retention &amp; Deletion</h2>
     <ul>
-      <li>Google AdMob.</li>
-      <li>Google Play Services.</li>
-      <li>Google Play Billing.</li>
-      <li>Other technical services if enabled in the application.</li>
+      <li><strong>Local Game Data:</strong> Stored on your device until you use <strong>Reset All Progress</strong> in Settings, clear the app's storage in Android Settings, or uninstall BlockNova.</li>
+      <li><strong>Third-Party Data:</strong> Data processed by Google AdMob and Google Play is retained according to Google's retention schedules.</li>
     </ul>
-    <p>
-      Third-party services operate under their own privacy policies.
-      Their data practices may differ from ours.
-    </p>
-  </section>
 
-  <section>
-    <h2>7. Data Sharing</h2>
+    <h2>6. Your Privacy Rights</h2>
     <p>
-      We do not sell your personal information.
+      Depending on your location (including under GDPR, UK GDPR, or CCPA/CPRA), you may have rights to
+      access, delete, or restrict the processing of your data and opt out of personalized advertising. You can
+      manage ad consent in <strong>Settings &rarr; Privacy &amp; Ad Preferences</strong>, reset your Advertising
+      ID in Android system settings, or contact us directly for assistance.
     </p>
-    <p>
-      Information may be shared with relevant service providers
-      when necessary to operate advertising, payment processing,
-      security, analytics and technical services.
-    </p>
-    <p>
-      Information may also be disclosed when legally required
-      or necessary to protect users, the application and our rights.
-    </p>
-  </section>
 
-  <section>
-    <h2>8. Data Security</h2>
+    <h2>7. Changes to This Privacy Policy</h2>
     <p>
-      We take reasonable technical and organizational measures
-      to protect information against unauthorized access,
-      alteration, loss and misuse.
+      We may update this Privacy Policy from time to time if game features or legal requirements change.
+      Updated versions will be posted on this page with a revised Effective Date.
     </p>
-    <p>
-      However, no electronic storage or internet transmission
-      method can be guaranteed to be completely secure.
-    </p>
-  </section>
 
-  <section>
-    <h2>9. Data Retention and Deletion</h2>
+    <h2>8. Contact Us</h2>
     <p>
-      Information is retained only for as long as reasonably
-      necessary for the purposes described in this policy,
-      subject to legal and operational requirements.
+      If you have any questions or privacy requests regarding BlockNova, please contact:
     </p>
     <p>
-      Locally stored game progress can generally be removed
-      by clearing application data or uninstalling the game.
+      <strong>Developer:</strong> Kefayet<br />
+      <strong>Email:</strong> <a href="mailto:kefayetullah10000@gmail.com">kefayetullah10000@gmail.com</a>
     </p>
-    <p>
-      Information processed by third-party providers may need
-      to be managed through their own privacy and account controls.
-    </p>
-    <p>
-      For privacy-related requests, contact us using the email
-      address provided below.
-    </p>
-  </section>
 
-  <section>
-    <h2>10. Children's Privacy</h2>
-    <p>
-      BlockNova does not intentionally request children to provide
-      personal information directly through ordinary gameplay.
-    </p>
-    <p>
-      Our intended audience and advertising configuration must comply
-      with applicable age requirements, Google Play Families policies
-      where applicable, and relevant child privacy laws.
-    </p>
-    <p>
-      Parents or guardians who believe that a child has provided
-      personal information inappropriately may contact us.
-    </p>
-  </section>
-
-  <section>
-    <h2>11. International Users</h2>
-    <p>
-      BlockNova may be available internationally. Depending on
-      your location, applicable privacy laws may provide rights
-      to access, correct, delete or object to certain processing
-      of personal information.
-    </p>
-    <p>
-      We aim to respect applicable privacy requirements,
-      including relevant Saudi Arabian and international
-      data protection regulations.
-    </p>
-  </section>
-
-  <section>
-    <h2>12. Your Privacy Choices</h2>
-    <p>
-      Depending on your location and applicable law, you may
-      have rights regarding personal information processed
-      by us or our service providers.
-    </p>
-    <p>
-      You can also manage available advertising preferences
-      and device privacy settings through Android and Google.
-    </p>
-  </section>
-
-  <section>
-    <h2>13. Changes to This Privacy Policy</h2>
-    <p>
-      We may update this Privacy Policy when the game,
-      services or applicable legal requirements change.
-    </p>
-    <p>
-      Updated versions will be published on this page with
-      a revised effective date.
-    </p>
-  </section>
-
-  <section>
-    <h2>14. Contact Us</h2>
-    <p>
-      If you have questions about this Privacy Policy,
-      data protection or privacy requests, contact the
-      BlockNova support team:
-    </p>
-    <p>
-      <strong>Application:</strong> BlockNova
-    </p>
-    <p>
-      <strong>Developer:</strong> BlockNova Development Team
-    </p>
-    <p>
-      <strong>Email:</strong>
-      <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">
-        YOUR_SUPPORT_EMAIL@example.com
-      </a>
-    </p>
-  </section>
-
-</main>
-
-<footer>
-  <p>© 2026 BlockNova. All rights reserved.</p>
-  <p>Play smart. Think fast. Explore beyond limits.</p>
-</footer>
-
+    <footer>
+      &copy; 2026 Kefayet. All rights reserved. BlockNova (com.aistudio.blocknova.blast).
+    </footer>
+  </main>
 </body>
 </html>
